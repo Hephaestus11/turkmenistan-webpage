@@ -1,0 +1,149 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Turkmenistan Webpage</title>
+    <link rel="icon" type="image/png" href="img/Turkmenistan-logo.webp">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap" rel="stylesheet">
+    
+    <!-- Icon -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  </head>
+
+  <body class="bg-gradient-to-t from-emerald-950 to-neutral-950 min-h-screen">
+    <header class="bg-rose-950 border-b border-t border-amber-500">
+      <nav class="flex justify-between items-center w-[92%] mx-auto mt-5 mb-5">
+        <div>
+          <img
+            class="w-28 h-28"
+            src="img/Turkmenistan-logo.webp"
+            alt="logo"
+          />
+        </div>
+
+        <div class="nav-links duration-150 md:static absolute bg-rose-950 z-50 md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex items-center px-5">
+          <ul
+            class="font-[Almendra] flex md:flex-row flex-col  md:item-center md:gap-[4vw] gap-10"
+          >
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl [&.active]:text-rose-500 underline" href="index.html">HOME</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="activities.html">ACTIVITIES</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="delicacies.html">DELICACIES</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="culture.html">CULTURE</a>
+            </li>
+          </ul>
+        </div>
+        <div class="flex items-center gap-6 relative z-[60]">
+            <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-neutral-300 text-5xl cursor-pointer md:hidden"></ion-icon>
+        </div>
+    </header>
+
+    <section class="relative w-full h-[80vh] min-h-[600px] flex items-center overflow-hidden">
+      <!-- Background Image using <img> tag -->
+      <img src="img/turkmenistan-ashgabat-photo-credit-shutterstock-gonetothemoon-1920x1080-1.jpg" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+      
+      <!-- Dark overlay to ensure text readability -->
+      <div class="absolute inset-0 bg-neutral-900/40 z-0"></div>
+      
+      <!-- Content Container -->
+      <div class="w-[92%] mx-auto relative z-10">
+        <div class="max-w-2xl">
+          <h1 class="text-5xl md:text-7xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+            Welcome To <br/>
+            Turkmenistan, Go <br/>
+            Explore
+          </h1>
+          <p class="font-[Domine] text-white text-lg md:text-xl mt-6 font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-2xl">
+            Turkmenistan is a land of striking paradoxes, where ancient Silk Road 
+            heritage meets a futuristically surreal modern identity. 
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <main class="w-[92%] mx-auto pb-32">
+
+      <div class="mt-32 flex flex-col md:flex-row md:items-center gap-10 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <div class="md:w-1/2">
+           <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+            Geography of Turkmenistan
+          </h1>
+          <p class="font-[Domine] text-white text-lg md:text-xl mt-6 font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-2xl">
+            Turkmenistan is a landlocked Central Asian nation dominated by the vast 
+            Karakum Desert, which covers over 80% of its land area. Situated between 
+            the Caspian Sea to the west and the Amu Darya River to the east, it experiences 
+            an arid, continental climate with hot summers and mild winters. The country has 
+            significant natural gas reserves. 
+          </p>
+        </div>
+        <div class="md:w-1/2 flex justify-center w-full mt-10 md:mt-0">
+          <div class="relative w-full max-w-md h-[400px]">
+            <div class="absolute bottom-0 left-0 w-[65%] h-[280px] shadow-2xl z-0 overflow-hidden transform hover:-translate-y-2 transition-transform duration-500">
+              <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80" alt="Traveler" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute top-0 right-0 w-[65%] h-[280px] shadow-2xl border-[10px] border-stone-100 z-10 overflow-hidden transform hover:-translate-y-2 transition-transform duration-500">
+               <img src="img/Turkmenistan-map-boundaries-cities-locator.jpg" alt="Airplane" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="mt-32 flex flex-col md:flex-row-reverse md:items-center gap-10 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <div class="md:w-1/2">
+          <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+            Language of Turkmenistan
+          </h1>
+          <p class="font-[Domine] text-white text-lg md:text-xl mt-6 font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-2xl">
+            The official language of Turkmenistan is Turkmen (türkmençe), spoken by the majority of the population and used in government, education, and media. It is a Turkic language closely related to Turkish and Azerbaijani. Russian remains a widely understood second language, used frequently in urban areas and for business.
+          </p>
+        </div>
+        <div class="md:w-1/2 flex justify-center w-full mt-10 md:mt-0">
+          <div class="relative w-full max-w-md h-[400px]">
+            <!-- Bottom Right Image -->
+            <div class="absolute bottom-0 right-0 w-[65%] h-[280px] shadow-2xl z-0 overflow-hidden transform hover:-translate-y-2 transition-transform duration-500">
+              <img src="img/tm-640w.webp" alt="Placeholder Background" class="w-full h-full object-cover">
+            </div>
+            <!-- Top Left Image -->
+            <div class="absolute top-0 left-0 w-[65%] h-[280px] shadow-2xl border-[10px] border-stone-100 z-10 overflow-hidden transform hover:-translate-y-2 transition-transform duration-500">
+               <img src="img/Turkmen_in_Nastaliq,_Latin,_and_Cyrillic.png" alt="Placeholder Top" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+
+    <script>
+        const navLinks = document.querySelector('.nav-links');
+        function onToggleMenu(e){
+            e.name = e.name === 'menu' ? 'close' : 'menu';
+            navLinks.classList.toggle('top-[1%]');
+        }
+        // Mark current page link as active
+        const currentPage = location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            }
+        });
+    </script>
+
+    <footer class="border-t border-zinc-500 py-10 mt-auto text-center">
+        <p class="text-xs text-white/40 uppercase tracking-widest font-bold">&copy; 2026 Copy Right. Turkmenistan Webpage.</p>
+    </footer>
+  </body>
+</html>

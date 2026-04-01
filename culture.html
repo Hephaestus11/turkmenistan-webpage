@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Turkmenistan Webpage</title>
+    <link rel="icon" type="image/png" href="img/Turkmenistan-logo.webp">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Icon -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  </head>
+
+  <body class="bg-gradient-to-t from-emerald-950 to-neutral-950 min-h-screen">
+    <header class="bg-rose-950 border-b border-t border-amber-500">
+      <nav class="flex justify-between items-center w-[92%] mx-auto mt-5 mb-5">
+        <div>
+          <img
+            class="w-28 h-28"
+            src="img/Turkmenistan-logo.webp"
+            alt="logo"
+          />
+        </div>
+
+        <div class="nav-links duration-150 md:static absolute bg-rose-950 z-50 md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex items-center px-5">
+          <ul
+            class="font-[Almendra] flex md:flex-row flex-col  md:item-center md:gap-[4vw] gap-10"
+          >
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="index.html">HOME</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="activities.html">ACTIVITIES</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl" href="delicacies.html">DELICACIES</a>
+            </li>
+            <li>
+              <a class="hover:text-rose-500 hover:underline text-amber-500 text-5xl [&.active]:text-rose-500 underline" href="culture.html">CULTURE</a>
+            </li>
+          </ul>
+        </div>
+        <div class="flex items-center gap-6 relative z-[60]">
+            <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-neutral-300 text-5xl cursor-pointer md:hidden"></ion-icon>
+        </div>
+    </header>
+
+
+    <main class="w-[92%] mx-auto pb-32">
+
+      <div class="mt-32 flex flex-col items-center text-center gap-6 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+          The "Turkmenchilik" Code
+        </h1>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Daily life is guided by a combination of three codes known as Turkmenchilik
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Adat (Customary Law): Traditional tribal rules and practices.
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Sherigat (Islamic Law): Moderate Sunni Muslim principles.
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Edep (Etiquette): Rules for proper behavior, deeply centered on respect for elders and hospitality.
+        </p>
+      </div>
+
+      <div class="mt-32 flex flex-col items-center text-center gap-6 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+          Tribal Identity & Traditions
+        </h1>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Turkmen society is historically divided into five major tribes (Tekke, Yomut, Ersari, Chowdur, and Saryk) 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Carpet Weaving: Each tribe has its own distinct geometric pattern (called a Gül) used in world-famous Turkmen carpets. 
+          This art is so central to their identity that these tribal patterns are featured on the national flag. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Akhal-Teke Horses: These "golden horses" are a source of immense national pride and are considered a symbol of the Turkmen spirit. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Dastans: Cultural heritage is preserved through these oral epic tales, often sung by a Bagşy (national storyteller) who plays the Dutar (a two-stringed lute).  
+        </p>
+      </div>
+
+      <div class="mt-32 flex flex-col items-center text-center gap-6 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+          Traditional Attire
+        </h1>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Clothing remains a visible part of cultural expression, especially during ceremonies. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          For Men: The most recognizable item is the Telpek, a large sheepskin hat (black, white, or brown) worn even in extreme heat. Older men often wear red or yellow striped robes (Don). 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          For Women: Traditional dress involves long, brightly colored silk dresses (Koynek) with intricate hand embroidery around the collar. Heavy silver jewelry embedded with carnelian stones is worn to ward off evil and signify status. 
+        </p>
+      </div>
+
+      <div class="mt-32 flex flex-col items-center text-center gap-6 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+          Social Etiquette for Visitors
+        </h1>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Hospitality is considered a sacred duty; it is often said that "every guest is sent by Allah". 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Greetings: A firm handshake is common between men. With women, it's polite to wait for them to extend their hand; otherwise, placing your hand over your heart is a respectful alternative. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Home Visits: Always remove your shoes before entering a home. It is customary to bring a small gift like sweets or fruit, but avoid gifting sharp objects like knives. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Bread: Bread is sacred. It should never be placed upside down or stepped on. 
+        </p>
+      </div>
+
+      <div class="mt-32 flex flex-col items-center text-center gap-6 bg-black/20 backdrop-blur-sm rounded-3xl p-6 md:p-12 shadow-2xl border border-white/10">
+        <h1 class="text-4xl md:text-6xl font-[Domine] text-stone-100 leading-[1.1] tracking-wide drop-shadow-lg">
+          Important Cultural Holidays
+        </h1>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Nowruz Bayramy (March 21-22): The spring equinox festival celebrating the New Year with street carnivals and traditional meals. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          National Melon Day (Second Sunday in August): A unique holiday celebrating the country’s famous sweet melons. 
+        </p>
+        <p class="font-[Domine] text-white text-lg md:text-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] max-w-3xl">
+          Carpet Day (Last Sunday in May): A major festival dedicated to the art and history of carpet making. 
+        </p>
+      </div>
+    </main>
+    
+    <script>
+        const navLinks = document.querySelector('.nav-links');
+        function onToggleMenu(e){
+            e.name = e.name === 'menu' ? 'close' : 'menu';
+            navLinks.classList.toggle('top-[1%]');
+        }
+        // Mark current page link as active
+        const currentPage = location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            }
+        });
+    </script>
+
+    <footer class="border-t border-zinc-500 py-10 mt-auto text-center">
+        <p class="text-xs text-white/40 uppercase tracking-widest font-bold">&copy; 2026 Copy Right. Turkmenistan Webpage.</p>
+    </footer>
+  </body>
+</html>
